@@ -1,0 +1,5 @@
+src/
+tests/
+build.mjs
+.gitignore
+*.mjs.map

@@ -1,0 +1,80 @@
+{
+  "name": "index-mapper",
+  "version": "1.0.0",
+  "description": "Tiny zero-dependency utility that replaces numeric array indices with stable keys — eliminates the #1 React/Angular list performance anti-pattern.",
+  "keywords": [
+    "react",
+    "key",
+    "stable-key",
+    "list",
+    "performance",
+    "map",
+    "angular",
+    "trackby",
+    "reconciliation",
+    "virtual-dom"
+  ],
+  "author": "Raza Raheem <razaraheem021@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    },
+    "./react": {
+      "import": "./dist/react.js",
+      "require": "./dist/react.cjs",
+      "types": "./dist/react.d.ts"
+    },
+    "./angular": {
+      "import": "./dist/angular.js",
+      "require": "./dist/angular.cjs",
+      "types": "./dist/angular.d.ts"
+    },
+    "./perf": {
+      "import": "./dist/perf.js",
+      "require": "./dist/perf.cjs",
+      "types": "./dist/perf.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "node build.mjs",
+    "build:types": "node build-types.mjs",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest",
+    "test:run": "node tests/run.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "^0.21.5"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/razaraheem/index-mapper"
+  },
+  "bugs": {
+    "url": "https://github.com/razaraheem/index-mapper/issues"
+  },
+  "homepage": "https://github.com/razaraheem/index-mapper#readme"
+}
